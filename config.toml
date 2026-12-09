@@ -1,0 +1,16 @@
+# Konfigurasi Streamlit. File ini HARUS berada di folder bernama ".streamlit"
+# (sejajar dengan app.py), lalu dibaca otomatis saat aplikasi dijalankan.
+
+[theme]
+base = "light"
+primaryColor = "#E45756"             # warna tombol, slider, elemen aktif
+backgroundColor = "#FFFFFF"          # latar halaman utama
+secondaryBackgroundColor = "#F3F5F8" # latar sidebar dan kotak input
+textColor = "#222222"
+font = "sans serif"                  # pilihan: "sans serif", "serif", "monospace"
+
+[server]
+headless = true                      # tidak membuka browser otomatis (cocok untuk deployment)
+
+[browser]
+gatherUsageStats = false             # nonaktifkan pengiriman statistik penggunaan
