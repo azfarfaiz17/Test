@@ -452,13 +452,13 @@ def page_predict():
                    "dari notebook.\n\n- " + "\n- ".join(mismatch))
 
     st.title("🔮 Prediksi Risiko Stroke")
-    st.caption("Alat bantu skrining awal berbasis data. **Bukan alat diagnosis** dan tidak menggantikan dokter.")
+    st.caption("Alat bantu skrining awal berbasis data dan *bukanlah alat diagnosis.** Untuk diagnosis, kunjungi pihak profesional.")
 
     # ---- Langkah 1: tingkat kewaspadaan (dijelaskan SEBELUM form)
     st.subheader("Langkah 1. Pilih tingkat kewaspadaan")
     st.write(
-        "Model tidak menjawab \"ya\" atau \"tidak\". Ia hanya memberi **perkiraan risiko** dalam persen. "
-        "**Tingkat kewaspadaan** menentukan seberapa rendah persen itu sudah dianggap \"perlu diperiksa\". "
+        "Model hanya memberi **perkiraan risiko** dalam persen. "
+        "**Tingkat kewaspadaan** menentukan seberapa rendah persen itu dianggap \"memerlukan pemeriksaan\". "
         "Makin waspada, makin banyak pasien stroke yang tertangkap, tetapi makin banyak pula orang sehat yang ikut diminta periksa."
     )
     rows = []
