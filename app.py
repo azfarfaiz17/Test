@@ -57,13 +57,13 @@ MODEL_SHORT = {"Ensemble": "Gabungan LR+XGBoost", "LR": "Regresi Logistik", "RF"
 OP_ORDER = ["hemat", "waspada", "sangat_waspada"]
 OP_INFO = {
     "hemat": dict(
-        nama="🟢 Hemat alarm",
+        nama="🟢 Rendah",
         arti="Hanya orang dengan risiko yang cukup tinggi yang diminta memeriksakan diri.",
         cocok="Cocok bila fasilitas pemeriksaan terbatas. Konsekuensinya, lebih banyak pasien stroke yang bisa terlewat."),
     "waspada": dict(
         nama="🟡 Waspada (disarankan)",
         arti="Batas risiko diturunkan sampai sekitar 9 dari 10 pasien stroke tertangkap pada data latih.",
-        cocok="Pilihan seimbang untuk skrining awal. Tujuan proyek ini adalah mengurangi pasien stroke yang terlewat."),
+        cocok="Pilihan seimbang untuk skrining awal. Tujuannya adalah mengurangi pasien stroke yang terlewat."),
     "sangat_waspada": dict(
         nama="🔴 Sangat waspada",
         arti="Batas risiko diturunkan lagi sampai sekitar 95 dari 100 pasien stroke tertangkap pada data latih.",
