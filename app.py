@@ -580,8 +580,8 @@ def page_predict():
                    + "\n\n- " + "\n- ".join(mismatch))
 
     st.title(L("🔮 Prediksi Risiko Stroke", "🔮 Stroke Risk Prediction"))
-    st.caption(L("Alat bantu skrining awal berbasis data. **Bukan alat diagnosis** dan tidak menggantikan dokter.",
-                 "A data-based early screening aid. **Not a diagnostic tool** and no substitute for a doctor."))
+    st.caption(L("Alat bantu skrining awal berbasis data dan **bukanlah alat diagnosis** dan tidak menggantikan dokter.",
+                 "A data-based early screening aid and **not a diagnostic tool** and not a substitute for a doctor."))
 
     # ---- Langkah 1: tingkat kewaspadaan (dijelaskan SEBELUM form)
     st.subheader(L("Langkah 1. Pilih tingkat kewaspadaan", "Step 1. Choose an alert level"))
