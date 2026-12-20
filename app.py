@@ -998,5 +998,5 @@ with st.container(key="topbar"):
 
 PAGES[page]()
 st.divider()
-st.caption(L("Proyek Data Mining dan Visualisasi. Alat bantu skrining, bukan alat diagnosis.",
-             "Data Mining and Visualization project. A screening aid, not a diagnostic tool."))
+st.caption(L("Proyek Data Mining dan Visualisasi.",
+             "Data Mining and Visualization project."))
